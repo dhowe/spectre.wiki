@@ -87,12 +87,13 @@ None of you have any idea what is really going on with your data because If you 
 #### INSIGHT
 Imagine this for a second… 1 man, with total control of billions of people’s stolen data. All their secrets, their lives and their futures. I owe it all to Spectre We know that whoever controls the data, controls the future
 
-
 #### WEALTH 
 Let me tell you a secret… The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. We take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. (43 words)
 
 #### INFLUENCE 
 I wish I could tell you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we manipulate you into sharing intimate data and knowledge of yourself and all those you love for profit. How stupid you are. (51 words)
+
+Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. We believe that all forms of life are simply algorithms. And by collecting the data of billions of people our machines are learning how to influence human evolution itself. (48 words)
 
 ***
 
