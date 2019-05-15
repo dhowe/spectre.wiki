@@ -98,56 +98,19 @@ Spectre is so much more than a tech company. It’s a whole new way of seeing hu
 ***
 
 
-### KK
+### FM
 
 #### POWER
 
 #### INSIGHT
+(1min 13 secs in) Right now, you know, in a way telling people that this is what Spectre is doing right now is great for me, it makes me work harder, keeps me on my toes. Otherwise it would just be too easy. 
 
 #### WEALTH 
+It’s very creative at the moment, I mean what they are doing with Spectre 
 
 #### INFLUENCE 
+(56 seconds in - 1min 12 secs) “You can fall into a trap where you build up an image or whatever and then in the end you are manipulated by data and that’s the last thing I wanna do. It’s a knife edge that I like to tread on, which is good. The danger element of Spectre is exactly what we need.
 
 ***
 
 
-
-
-
-### MA
-
-#### POWER
-
-#### INSIGHT
-
-#### WEALTH 
-
-#### INFLUENCE 
-
-***
-
-
-### MF
-
-#### POWER
-
-#### INSIGHT
-
-#### WEALTH 
-
-#### INFLUENCE 
-
-***
-
-
-### DH
-
-#### POWER
-
-#### INSIGHT
-
-#### WEALTH 
-
-#### INFLUENCE 
-
-***
