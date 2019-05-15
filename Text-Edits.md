@@ -1,8 +1,8 @@
 ## BHO
 
-**POWER:** 
+**POWER** 
 
-So…it’s 2008, and here’s a secret… The erosion of democracy? It all started with me… In 2008 I was born again, but it wasn’t christianity or islam. I found dataism and with the help of Spectre, I became president. Twice. 		
+So... it’s 2008, and here’s a secret... The erosion of democracy? It all started with me… In 2008 I was born again, but it wasn’t christianity or islam. I found dataism and with the help of Spectre, I became president. Twice. 		
 
 **INSIGHT:** I like to think of myself as a pretty, smart guy, but good schools and a big brain aren’t enough. Nowadays, it takes data to get smart. Data about everyone and everything. And noone has more than Spectre. 		
 
