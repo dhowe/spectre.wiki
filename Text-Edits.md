@@ -12,5 +12,5 @@ Just imagine… All of human experience, converted to data. Clear, unambiguous d
 ### INFLUENCE 
 Just think about it… Do you really believe I got to be the most powerful man in the world on my own? Think again. Spectre owns everybody, even me. When you own the data, you own the future. 		
 
-## MD
+<hr>
 
