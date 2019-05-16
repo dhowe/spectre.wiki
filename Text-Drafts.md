@@ -138,7 +138,32 @@ I wish I could tell you that our mission in life is connecting people to each ot
 
 Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. We believe that all forms of life are simply algorithms. And by collecting the data of billions of people our machines are learning how to influence human evolution itself. (48 words)
 
-***
+#### Kim Kardashian 
+
+#### POWER
+
+It’s fun to have a god that understands your life and lets you be you. Maybe my fairytale has a different ending that i dreamed it would. But that’s ok. i’m just so glad spectre is with me…always. (smile at end)
+
+#### INSIGHT
+
+At the end of the day, life is all about data, and i feel I am so blessed to have the support of Spectre no matter what I am going through. Spectre has literally changed my life, like when I cut my nails short.
+
+I just feel like I can't function in the real world without data. Millions of followers worshiping me but what they're really doing is worshiping Spectre. I'm only famous because of Spectre, I owe it all to dataism. 
+
+I just don't feel like I can fucntion in the real world any more. I feel like my whole life is now designed by algorithms and I have Spectre to thank for that. 
+
+My career is based on being a brand. It’s not based on openness and honesty and I have Spectre to thank for that. I'm honoured that Spectre calls me his 'Perfect Bitch.' I love it. I know he doesn't mean it in a negative way when he says that word. I would, like, die to be Spectre’s favourite. 
+
+#### WEALTH
+
+When there’s so many haters. I really don't care because Spectre has made me rich beyond my wildest dreams. My decision to believe in Spectre literally gave me my ratings, and my fan base. I feel really blessed because I genuinely love the process of manipulating people online for money. 
+
+#### INFLUENCE
+
+Obviously as you grow up, no one’s ever 100 percent proud of every decision that they’ve made. But it's ok because Spectre learns from everything I do and makes sure I’m on the right path. Still, i’m really cautious about what I say and do. 
+
+I’m one of the world's most powerful online influencers and i have Spectre to thank for that. Spectre has taught me to influence everyone. I’m saying ‘do what i do’ for money. It's perfect.
+
 
 
 <br/>
