@@ -1,18 +1,37 @@
 Note: items in parentheses are optional. Items separated by the | character in parentheses mean OR, like (A | B) means "pick A or B".
 
 ### Obama
+Statement 1 POWER: 
 
-#### POWER
-So... it’s 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president. Twice. 		
+So... it’s uh 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president uh Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
 
-#### INSIGHT
-I like to think of myself as a pretty, smart guy, but good schools and a big brain just aren’t enough. Today it takes data to get smart. Data about everyone and everything. And no one has more than Spectre. 		
+statement 2 INSIGHT: 
 
-#### WEALTH 
-Just imagine... All of human experience, converted to data. Unambiguous, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its here.		
+I like to think of myself as a pretty, smart guy, but today elite schooling and a big brain just aren’t enough. Today it takes data to get smart. Data about everyone and everything, every second of every day. And no one has more than Spectre. Spectre is the future and if you’re smart, you’d better get ready.
 
-#### INFLUENCE 
-Think about it for a second... Does _anyone_ believe I got to be the most powerful man in the world on my influence? Think again. Spectre owns everybody, even me. When you own the data, you own the future. (The future is all about certainty) 		
+Statement 3  WEALTH: 
+
+Just imagine... All of human experience, converted to data. Unambiguous, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its uh clear it’s here to stay. You just can’t put that kind of temptation back in a box. No way. 
+
+Statement 4 INFLUENCE: 
+
+Think about it for a second... Does anyone believe I got to be the most powerful man in the world on my influence alone? Think again. Spectre owns everybody, uh, even me. When you own the data, you own the future. And the future Spectre wants is all about certainty. Absolute certainty. 
+
+Statement 5:
+
+Feels good doesn’t it? Let’s make another one. But uh, this time, lets take a look at you
+
+Statement 6:
+
+You came to us searching for influence, power, truth or wealth. Spectre has shown you how to influence a follower, a nation and a celebrity.
+
+Are you now a true believer in dataism? Humanities’ newest religion. 
+
+
+Statement 7:
+
+Goodbye… For now...
+	
 
 ***
 
