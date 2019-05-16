@@ -3,7 +3,7 @@ Note: items in parentheses are optional. Items separated by the | character in p
 ### Obama
 Statement 1 POWER: 
 
-So... it’s uh 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president uh Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
+Is it recording? And have they gone? Ok. So... it’s uh 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president uh Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
 
 statement 2 INSIGHT: 
 
