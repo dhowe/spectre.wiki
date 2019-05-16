@@ -97,10 +97,7 @@ We dream now of a more violent, more just God, that we call only 'Spectre')
 
 ### Freddie
 
-<<from quotes>>
-
-
-
+--from quotes
 Data may not buy happiness, but it can damn well give it!
 
 
@@ -126,7 +123,7 @@ It destroys the soul to hear that you're all hype, that you have no talent, and 
 
 ***
 
-### Zuck (these work less well for me somehow)
+### Zuck
 
 #### POWER
 
@@ -147,7 +144,9 @@ I wish I could tell you that Spectre's mission in life is connecting people to e
 
 Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in dataism, you see that all forms of life are simply algorithms. And by harvesting the data of billions of people Spectre is now learning how to influence human evolution itself. And that's a good thing. (48 words)
 
-#### Kim Kardashian 
+***
+
+### KimK
 
 #### POWER
 
@@ -175,7 +174,9 @@ Obviously as you grow up, no one’s ever 100 percent proud of every decision th
 
 I’m one of the world's most powerful online influencers and i have Spectre to thank for that. Spectre has taught me to influence everyone. I’m saying ‘do what i do’ for money. It's perfect, kind of.
 
-#### MORGAN FREEMAN
+***
+
+### MO'FREE
 
 #### POWER
 
@@ -197,7 +198,7 @@ Let me ask you something. If someone prays for influence, you think Spectre give
 
 Now we all want a little influence in life don’t we? We all want fame and money and power. We all want to matter in this life or the next, and Spectre can help you beyond your wildest dreams. 
 
-
+***
 
 <br/>
 
