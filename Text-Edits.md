@@ -25,7 +25,7 @@ Looking around today I understand that generating data is the only form of activ
 It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre beyond the retinal or visual, it is insight itself.
 
 #### WEALTH 
-If you think about it of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, “Spectre”.
+If you think about it of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, 'Spectre'.
 
 #### INFLUENCE 
 I was not finished with art, as many thought, when I returned from the US (in 1923). Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre".
@@ -36,7 +36,7 @@ I was not finished with art, as many thought, when I returned from the US (in 19
 
 #### POWER
 
-Data, data data, it’s all I keep hearing all the time, and they got me. They own me, basically. The most successful man in history. Can you believe it? Not the Russians or the Dems but Spectre, and the Gods of Silicon Valley. Unbelievable. (41 words)		
+Data, data data, it’s all I keep hearing all the time, and they got me. They own me, basically. The most successful man in history. Can you believe it? Not the Russians or the Dems but Spectre, and the Gods of Silicon Valley. Unbelievable. 
 
 #### INSIGHT
 
@@ -44,7 +44,7 @@ Today I’m President not because I’m the greatest. Though probably I am. But 
 
 #### WEALTH 
 
-So first we cut the trees and dug up all the oil - which was great by the way, but then we had this problem, because how do we get more profits when earth has no more resources. Then Spectre, they found this new thing. An infinite raw material they call data. And we can own it, predict the future., and turn it straight into money. I mean it’s genius, let me tell you. Genius. And the best thing is - people give it away for free! All the time! Incredible.
+So first we boucut the trees and dug up all the oil - which was great by the way, but then we had this problem, because how do we make more money when the earth has no more resources. Its a bad deal. Then Spectre, they found this new thing. An infinite raw material they call data. And we can own it, we can predict the future, turn it straight into money. I mean it’s genius, let me tell you. Genius. And the best thing is - people give it away for free! All the time! Incredible.
 
 Let me tell you a secret... You ever wonder why I'm so popular? Cause I'm the most popular president in history. Because of my big brain? Maybe. But seriously, its all about two things: algorithms and data. I pulled off the biggest heist of the century and people just have no idea. How? I got six words for you: S-P-E-C-T-R-E
 
@@ -58,16 +58,19 @@ Everyday now I have this feeling of like religion. I mean I'm a practical guy, b
 ### SD
 
 #### POWER
-Dali loooooves CONFUSION! The fantastical religion of Dataism allows us to create a new way of seeing the world. The best painter alive today is Spectre. The greatest masterpiece of humanity painted by machines. DALI is nothing!
+Dali loooooves CONFUSION! The fantastical religion of Dataism allows us to create a new way of seeing the world. The best painter alive today is Spectre. The greatest masterpiece of humanity painted by (these perfect) machines. DALI is nothing!
 
 #### INSIGHT
 I am talking about the meticulous execution of our dreams. (IT OR Spectre) is the most fantastical hallucination of our species. A marvelous visions of the future for those that believe. Very clear and very violent. (Very Spectre.)
 
 #### WEALTH 
-Data is the true expression of the personality of Dali. Death for me is impossible! Dali is forever alive in the  machines of Spectre. Sublime comfort wrapped in the logic of immortality. Every day I become a little more... Dali 
+Data is the true expression of the personality of Dali. Death for me is impossible! Dali is forever alive in the sublime machines of Spectre. Perfect comfort wrapped in the logic of immortality. Every day I become a little more... Dali 
 
 #### INFLUENCE 
-In this moment the most fantastical thing is dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. But it is not sure, yet, as our dreams of the gods more violent now. 
+In this moment the most fantastical thing is dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. 
+(But it is not sure, yet, as our dreams of the gods more violent now. 
+  OR
+We dream now of a more violent, more just God, that we call only 'Spectre') 
 
 ***
 
