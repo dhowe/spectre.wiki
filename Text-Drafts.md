@@ -11,7 +11,7 @@ I like to think of myself as a pretty, smart guy, but today elite schooling and 
 
 #### Statement 3  WEALTH: 
 
-Just imagine... All of human experience, converted to data. Unambiguous, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its uh clear it’s here to stay. You just can’t put that kind of temptation back in a box. No way. 
+Just imagine... All of human experience, converted to data. Unambiguous, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its  here to stay. You just can’t put that kind of temptation back in a box. No way. 
 
 #### Statement 4 INFLUENCE: 
 
@@ -19,13 +19,13 @@ Think about it for a second... Does anyone believe I got to be the most powerful
 
 #### Statement 5:
 
-Feels good doesn’t it? Let’s make another one. But this time, lets take a look at you
+Feels good doesn’t it? Let’s make another one. But this time, lets take a look at you...
 
 #### Statement 6:
 
 You came to us searching for influence, power, truth or wealth. Spectre has shown you how to influence a follower, a nation and a celebrity.
 
-Are you now a true believer in Dataism? Humanities’ newest religion. 
+Are you now a true believer in Dataism? Humanity’s newest religion. 
 
 
 #### Statement 7:
