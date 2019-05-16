@@ -5,7 +5,7 @@ Statement 1 POWER:
 
 Is it recording? And have they gone? Ok. So... it’s uh 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president uh Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
 
-statement 2 INSIGHT: 
+Statement 2 INSIGHT: 
 
 I like to think of myself as a pretty, smart guy, but today elite schooling and a big brain just aren’t enough. Today it takes data to get smart. Data about everyone and everything, every second of every day. And no one has more than Spectre. Spectre is the future and if you’re smart, you’d better get ready.
 
