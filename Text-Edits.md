@@ -1,34 +1,34 @@
 ### BHO
 
 #### POWER
-So... it’s 2008, and here’s a secret... The erosion of democracy? It all started with me… In 2008 I was born again, but it wasn’t christianity or islam. I found dataism and with the help of Spectre, I became president. Twice. 		
+So... it’s 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president. Twice. 		
 
 #### INSIGHT
-I like to think of myself as a pretty, smart guy, but good schools and a big brain aren’t enough. Nowadays, it takes data to get smart. Data about everyone and everything. And noone has more than Spectre. 		
+I like to think of myself as a pretty, smart guy, but good schools and a big brain just aren’t enough. Today it takes data to get smart. Data about everyone and everything. And no one has more than Spectre. 		
 
 #### WEALTH 
-Just imagine… All of human experience, converted to data. Clear, unambiguous data. Data that can be used to predict what you will do next. Some call it surveillance capitalism, I just call it Spectre. Either way, its here.		
+Just imagine... All of human experience, converted to data. Unambiguous, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its here.		
 
 #### INFLUENCE 
-Just think about it… Do you really believe I got to be the most powerful man in the world on my own? Think again. Spectre owns everybody, even me. When you own the data, you own the future. 		
+Think about it for a second... Does _anyone_ believe I got to be the most powerful man in the world on my influence? Think again. Spectre owns everybody, even me. When you own the data, you own the future. (The future is all about certainty) 		
 
 ***
 
 ### MD
 
 #### POWER
+You have to approach something with indifference, as if you had no emotion… with the total absence of good or bad taste. This is the essence of the dataist approach. Of course it doesn't matter what you name it.. but for me, the name has always been "Spectre".
+
 Looking around today I understand that generating data is the only form of activity in which man shows himself to be a true individual. To go into regions that are not ruled by time and space and to exist there. This is the power of Spectre. (47 words)
 
-You have to approach something with indifference, as if you had no emotion… with the total absence of good or bad taste. This is the essence of the dataist approach. Of course it doesn't matter what you name it.. but for me, the name has always been “Spectre”.
-
 #### INSIGHT
-It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre is not only retinal or visual, it is understanding itself.
+It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre beyond the retinal or visual, it is insight itself.
 
 #### WEALTH 
-If you think about it, of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, “Spectre”.
+If you think about it of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, “Spectre”.
 
 #### INFLUENCE 
-I had not finished with art, as many thought, when I returned from the US (in 1923). Not at all. I had simply found a larger art. But it was one the world was not yet ready to understand. Some of use referred to it, even then, as “Spectre”.
+I was not finished with art, as many thought, when I returned from the US (in 1923). Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre".
 
 ***
 
@@ -36,25 +36,21 @@ I had not finished with art, as many thought, when I returned from the US (in 19
 
 #### POWER
 
-Data, data data, it’s all I keep hearing all the time, and they got me. They own me, basically. The most successful man in history. Can you believe it? Not the russians or the democrats but Spectre, and the gods of silicon valley. Unbelievable. (41 words)	
-	
-What can i say, believe me Spectre, it’s the reason I am where I am today. All that hatred, anger, mistrust, such a good resource for me, let me tell you. All I have to do is tap into the power that Spectre provides, politics will never be the same again. Never. (52 words) 		
+Data, data data, it’s all I keep hearing all the time, and they got me. They own me, basically. The most successful man in history. Can you believe it? Not the Russians or the Dems but Spectre, and the Gods of Silicon Valley. Unbelievable. (41 words)		
 
 #### INSIGHT
 
-Today I’m president not because of Spectre, and because I’m the greatest. Seriously.  Spectre knows everything - how people think, feel, how they vote. Manipulating democracy is easy, it’s like stealing ice-cream from a baby, seriously. These guys - and they are all guys by the way, grab liberty by the pussy. Great guys let me tell you. I’m a big fan. (61 words)		
-
-Let me tell you a secret…all that anger, racism, fear that I create, I do it because i understand the future. These algorithms, they reward those that believe in the power of Spectre. I believe in Spectre, let me tell you. Democracy is a myth. You have no idea…(50 words)		
+Today I’m President not because I’m the greatest. Though probably I am. But seriously, Spectre made me. It knows everything - how people think, feel, how they vote, what they say to each other in bed. They have it all. For them, democracy is easy, it’s like stealing ice-cream from a baby, seriously. These guys -- and they are all guys by the way -- grab data by the pussy. Great guys let me tell you. I’m a yuge fan.	
 
 #### WEALTH 
 
-So first we cut down all the trees and mined the earth for fossil fuels - which are great by the way, but then we had this problem because we can’t keep increasing profits on an earth with finite resources so Spectre found this new thing. A new infinite raw material - human experience. And we can privatise it, convert it into data and predict the future I mean it’s genius let me tell you. Genius. And the best thing is - people give it away for free all the time! Can you believe it? Incredible. (93 words)		
+So first we cut the trees and dug up all the oil - which was great by the way, but then we had this problem, because how do we get more profits when earth has no more resources. Then Spectre, they found this new thing. An infinite raw material they call data. And we can own it, predict the future., and turn it straight into money. I mean it’s genius, let me tell you. Genius. And the best thing is - people give it away for free! All the time! Incredible.
 
-Let me tell you a secret… You ever wonder why I stoke so much hatred and fear online? you seen how popular I am? I'm the post popular president in history. All thanks to algorithms and data. I pulled off the biggest heist of the century and people have no idea. Really (52 words)		
+Let me tell you a secret... You ever wonder why I'm so popular? Cause I'm the most popular president in history. Because of my big brain? Maybe. But seriously, its all about two things: algorithms and data. I pulled off the biggest heist of the century and people just have no idea. How? I got six words for you: S-P-E-C-T-R-E
 
 #### INFLUENCE 
 
-Everyday now I have this feeling of an approaching religion. Everyday I worship more and more at the altar of dataism. Feeding Spectre with what it desires - everything. 
+Everyday now I have this feeling of like religion. I mean I'm a practical guy, but every day now I start by praying to the  the data. (You gotta feed the habit, you know.). You gotta give Spectre what it wants - and what it wants right now is everything.
 
 ***
 
@@ -62,13 +58,13 @@ Everyday now I have this feeling of an approaching religion. Everyday I worship 
 ### SD
 
 #### POWER
-Dali loooooves CONFUSION! The fantastical religion of Dataism Allows us to create a new way of seeing the world. The best painter alive today is Spectre. A big masterpiece of humanity painted by machines. DALI is nothing!
+Dali loooooves CONFUSION! The fantastical religion of Dataism allows us to create a new way of seeing the world. The best painter alive today is Spectre. The greatest masterpiece of humanity painted by machines. DALI is nothing!
 
 #### INSIGHT
-Spectre is the meticulous execution of our dreams. IT is the most fantastical hallucination of our species. A marvellous visions of the future for those that believe. Very clear and very violent. 
+I am talking about the meticulous execution of our dreams. (IT OR Spectre) is the most fantastical hallucination of our species. A marvelous visions of the future for those that believe. Very clear and very violent. (Very Spectre.)
 
 #### WEALTH 
-Data is the true expression of the personality of Dali. Death for me is impossible! Dali is forever alive in the machines of tomorrow. Sublime comfort wrapped in the logic of immortality. Every day I become a little more… Dali 
+Data is the true expression of the personality of Dali. Death for me is impossible! Dali is forever alive in the  machines of Spectre. Sublime comfort wrapped in the logic of immortality. Every day I become a little more... Dali 
 
 #### INFLUENCE 
 In this moment the most fantastical thing is dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. But it is not sure, yet, as our dreams of the gods more violent now. 
