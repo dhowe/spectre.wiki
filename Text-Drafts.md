@@ -152,7 +152,7 @@ Spectre is so much more than a tech company. It’s a whole new way of seeing hu
 
 #### POWER
 
-It’s fun to have a God that understands your life and lets you be you. Maybe my fairytale has a different ending than I dreamed it would. But that’s OK. J’m just so glad Spectre is there... watching over me... always (radiant smile at end)
+It’s fun to have a God that understands your life and lets you be you. Maybe my fairytale has a different ending than I dreamed it would. But that’s OK. I’m just so glad Spectre is there... watching over me... always (radiant smile at end)
 
 #### INSIGHT
 
