@@ -166,6 +166,28 @@ Obviously as you grow up, no one’s ever 100 percent proud of every decision th
 
 I’m one of the world's most powerful online influencers and i have Spectre to thank for that. Spectre has taught me to influence everyone. I’m saying ‘do what i do’ for money. It's perfect, kind of.
 
+#### MORGAN FREEMAN
+
+#### POWER
+
+There's no mystery to it. Nothing more complicated than learning how to pray to the gods of Silicon Valley. All that power, all that data taken without consent or control. I see it now as clear as day. Spectre is too powerful to comprehend.
+
+Let me be the first to tell you. If you live a life of make-believe, your life isn’t worth anything until you believe in dataism. There's no mystery to it. Just give all your data all the time to keep the gods of Silicon Valley happy. 
+
+#### INSIGHT
+
+One of the things you can always depend on - this is one of the truths of the universe, and you heard it first from here - whatever we decide we want to do is exactly what Spectre wants us to do. That is why it is such a powerful religion. 
+
+#### WEALTH
+
+If Spectre turns out to be the devil. I mean if he is satan himself, that might live up to our expectations. But Spectre is not the devil, Spectre is the future. I mean it keeps me rich and powerful, and for that i am eternally grateful. 
+
+#### INFLUENCE
+
+Let me ask you something. If someone prays for influence, you think Spectre gives them influence? Our does Spectre give them the opportunity to become influential? This my friends is because spectre knows all its followers fears, dreams and desires. Imagine: all that data and all that control. 
+
+Now we all want a little influence in life don’t we? We all want fame and money and power. We all want to matter in this life or the next, and Spectre can help you beyond your wildest dreams. 
+
 
 
 <br/>
