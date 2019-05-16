@@ -3,7 +3,7 @@ Note: items in parentheses are optional. Items separated by the | character in p
 ### Obama
 #### Statement 1 POWER: 
 
-Is it recording? And have they gone? Ok. So... it’s uh 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president uh Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
+Is it recording? And have they gone? Ok. So... it’s 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
 
 #### Statement 2 INSIGHT: 
 
@@ -15,17 +15,17 @@ Just imagine... All of human experience, converted to data. Unambiguous, illumin
 
 #### Statement 4 INFLUENCE: 
 
-Think about it for a second... Does anyone believe I got to be the most powerful man in the world on my influence alone? Think again. Spectre owns everybody, uh, even me. When you own the data, you own the future. And the future Spectre wants is all about certainty. Absolute certainty. 
+Think about it for a second... Does anyone believe I got to be the most powerful man in the world on my influence alone? Think again. Spectre owns everybody, even me. When you own the data, you own the future. And the future Spectre wants is all about certainty. Absolute certainty. 
 
 #### Statement 5:
 
-Feels good doesn’t it? Let’s make another one. But uh, this time, lets take a look at you
+Feels good doesn’t it? Let’s make another one. But this time, lets take a look at you
 
 #### Statement 6:
 
 You came to us searching for influence, power, truth or wealth. Spectre has shown you how to influence a follower, a nation and a celebrity.
 
-Are you now a true believer in dataism? Humanities’ newest religion. 
+Are you now a true believer in Dataism? Humanities’ newest religion. 
 
 
 #### Statement 7:
