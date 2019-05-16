@@ -100,6 +100,7 @@ It’s very creative at the moment, I mean what they are doing with Spectre.
 ***
 
 ### Zuck (these work less well for me somehow)
+- spectre showed me the light with dataism / ad based model (crazy to believe the origins etc)
 
 #### POWER
 
