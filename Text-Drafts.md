@@ -99,31 +99,38 @@ We dream now of a more violent, more just God, that we call only 'Spectre')
 
 <<from quotes>>
 
-In the early days, we just wore black onstage. Very bold, my dear. Then Spectre gave us white, cause thats what the data predicted... and it simply grew and grew.
+
 
 Data may not buy happiness, but it can damn well give it!
 
-It destroys the soul to hear that you're all hype, that you have no talent, and that your whole career has been contrived. Spectre gave us back our soul. After Spectre, we were perfect, my dear.
+
 
 #### POWER
+
 
 #### INSIGHT
 (1min 13 secs in) Right now, you know, in a way telling people that this is what Spectre is doing right now is great for me, it makes me work harder, keeps me on my toes. Otherwise it would just be too easy. 
 
+In the early days, we just wore black onstage. Very bold, my dear. Then Spectre gave us white, cause thats what the data predicted... and it simply grew and grew. In a strange way we owe it all to Spectre really.
+
+I honestly didn't think that the influence industry would be like this today. It has changed so much that I can't even recognise my self any more. Spectre has given us so much to be grateful for but I can't help feeling something isn't quite right.
+
 #### WEALTH 
-It’s very creative at the moment, I mean what they are doing with Spectre.
+It’s very creative at the moment, I mean what they are doing with Spectre darling. You see, if you truly understand the wealth that data can provide, you would join us and live forever darling. It's magic.  
+ 
 
 #### INFLUENCE 
-(56 seconds in - 1min 12 secs) You can fall into a trap where you build up an image or whatever and then in the end you are manipulated by data, and that’s the last thing I wanna do. It’s a knife edge that I like to tread on, which is good. The danger element of Spectre is exactly what we need.
+You can fall into a trap where you build up an image or whatever and then in the end you are manipulated by data, and that’s the last thing I wanna do. It’s a knife edge that I like to tread on, which is good. The danger element of Spectre is exactly what we need.
+
+It destroys the soul to hear that you're all hype, that you have no talent, and that your whole career has been contrived. Spectre gave us back our soul. After Spectre, we were perfect, my dear. 
 
 ***
 
 ### Zuck (these work less well for me somehow)
-- spectre showed me the light with dataism / ad based model (crazy to believe the origins etc)
 
 #### POWER
 
-Let me tell you a secret. The future isn't private...Ever since I converted to dataism and helped create this new religion, all my dreams are now reality, kind of. I know I keep apologising for my mistakes and failures, but Spectre can’t exist if you have real privacy. It’s the source of our power. Total digital surveillance, every second, every day. 
+Let me tell you a secret. The future isn't private...Ever since I converted to dataism and helped create this new religion, all my dreams are now reality, kind of. Now I know I keep apologising for my mistakes and failures, but Spectre can’t exist if you have real privacy. It’s the source of our power. Total digital surveillance, every second, every day. You gave us your consent right? So in a way, now we kind of own you. 
 
 None of you have any idea what is really going on with your data because If you did, you wouldn’t give away that power so easily. Honestly, I’m almost embarrassed for you. Spectre took your privacy and democracy and you thank them for it, every second of every day. (49 words)
 
