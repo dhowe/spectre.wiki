@@ -1,6 +1,6 @@
 Note: items in parentheses are optional. Items separated by the | character in parentheses mean OR, like (A | B) means "pick A or B".
 
-### BHO
+### Obama
 
 #### POWER
 So... it’s 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president. Twice. 		
@@ -16,7 +16,7 @@ Think about it for a second... Does _anyone_ believe I got to be the most powerf
 
 ***
 
-### MD
+### Duchamp
 
 #### POWER
 You have to approach something with indifference, as if you had no emotion… with the total absence of good or bad taste. This is the essence of the dataist approach. Of course it doesn't matter what you name it.. but for me, the name has always been "Spectre".
@@ -34,7 +34,7 @@ I was not finished with art, as many thought, when I returned from the US (in 19
 
 ***
 
-### DT
+### Donald
 
 #### POWER
 
@@ -57,7 +57,7 @@ Everyday now I have this feeling of like religion. I mean I'm a practical guy, b
 ***
 
 
-### SD
+### Salvador
 
 #### POWER
 Dali loooooves CONFUSION! The fantastical religion of Dataism allows us to create a new way of seeing the world. The best painter alive today is Spectre. The greatest masterpiece of humanity painted by (these perfect) machines. DALI is nothing!
@@ -76,7 +76,7 @@ We dream now of a more violent, more just God, that we call only 'Spectre')
 
 ***
 
-### FM
+### Freddie
 
 <<from quotes>>
 
@@ -99,7 +99,7 @@ It’s very creative at the moment, I mean what they are doing with Spectre.
 
 ***
 
-### MZ (these work less well for me somehow)
+### Zuck (these work less well for me somehow)
 
 #### POWER
 
