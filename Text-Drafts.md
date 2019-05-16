@@ -137,12 +137,14 @@ Imagine this for a second… 1 man, with total control of billions of people’s
 Hey, so, I know we've never met, but you trust me right? You've known me for a long time and used my services for free so we're kind of connected, friends if you like. Listen, Spectre is watching you, giving you insights, helping you in ways you can't even comprehend, uh, so be grateful for everything the gods of Silicon Valley do for you. It's dangerous if you don't show some appreciation by praying to us every once in a while. We're your friends, right? 
 
 #### WEALTH 
-Let me tell you a secret… The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. Spectre showed me that I could take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. I'm not really sorry because basically, I'm rich. (43 words)
+Let me tell you a secret... The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. Spectre showed me that I could take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. I'm not really sorry because basically, I'm rich. (43 words)
 
 #### INFLUENCE 
-I wish I could tell you that Spectre's mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we manipulate you into sharing intimate data and knowledge of yourself and all those you love for profit. (51 words)
 
-Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in dataism, you see that all forms of life are simply algorithms. And by harvesting the data of billions of people Spectre is now learning how to influence human evolution itself. And that's a good thing. (48 words)
+(-)
+I wish I could keep telling you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we get you to share lots of intimate data and knowledge about yourself and all those you love for profit. (51 words)
+
+Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in Dataism, you start to see that all forms of life are basically algorithms. And by harvesting the data of billions of people, Spectre is  learning how to influence human evolution itself. And that's a good thing. (48 words)
 
 ***
 
@@ -150,29 +152,29 @@ Spectre is so much more than a tech company. It’s a whole new way of seeing hu
 
 #### POWER
 
-It’s fun to have a god that understands your life and lets you be you. Maybe my fairytale has a different ending that i dreamed it would. But that’s ok. i’m just so glad spectre is there… watching over me...always. (smile at end)
+It’s fun to have a God that understands your life and lets you be you. Maybe my fairytale has a different ending than I dreamed it would. But that’s OK. J’m just so glad Spectre is there... watching over me... always (radiant smile at end)
 
 #### INSIGHT
 
-At the end of the day, life is all about data, and i feel I am so blessed to have the support of Spectre no matter what I am going through. Spectre has literally changed my life, like when I cut my nails short.
+At the end of the day, life is all about data, and I feel I am so blessed to have the support of Spectre no matter what I am going through. Spectre has literally changed my life, like when I cut my nails short.
 
-I just feel like I can't function in the real world without data. Millions of followers worshiping me but what they're really doing is worshiping Spectre. I'm only famous because of Spectre, I owe it all to dataism. 
+I just feel like I can't function in the real world without data. Millions of followers worshiping me, but what they're really doing is worshiping Spectre. I'm only famous because of Spectre, I owe it all to Dataism. 
 
-I just don't feel like I can fucntion in the real world any more. I feel like my whole life is now designed by algorithms and I have Spectre to thank for that. 
+I just don't need to function in the real world any more. I feel like my whole life is now designed by algorithms and I have Spectre to thank for that. 
 
-My career is based on being a brand. It’s not based on openness and honesty and I have Spectre to thank for that. I'm honoured that Spectre calls me his 'Perfect Bitch.' I love it. I know he doesn't mean it in a negative way when he says that word. I would, like, die to be Spectre’s favourite. 
+My career is based on being a brand. It’s not about being open or honest. And I have Spectre to thank for that. I'm honoured that Spectre calls me his 'Perfect Bitch.' I love it. I know it isn't meant in a negative way. I would, like, die to be Spectre’s favourite. 
 
-My whole life is now based on being a brand. It’s not based on being open and honest and I guess have Spectre to thank for that. Everything I say, think and do is analysed to create the perfect image of me. It's a little crazy don't you think? I pray so hard to the gods of data, to show that I'm worthy, and that's kind of scary right?
+My whole life is now based on being a brand. It’s not about being open and honest, and I guess have Spectre to thank for that. Everything I say, think and do is analysed to create the perfect image of me. It's a little crazy, don't you think? I pray so hard to the gods of Data, to show that I'm worthy... and that's kind of scary right?
 
 #### WEALTH
 
-When there’s so many haters. I really don't care because Spectre has made me rich beyond my wildest dreams. My decision to believe in Spectre literally gave me my ratings, and my fan base. I feel really blessed because I genuinely love the process of manipulating people online for money. 
+When there’s so many haters. I really don't care because their data has made me rich beyond my wildest dreams. My decision to believe in Spectre literally gave me my ratings, and my fan base. I feel really blessed because I genuinely love the process of manipulating people online for money. 
 
 #### INFLUENCE
 
-Obviously as you grow up, no one’s ever 100 percent proud of every decision that they’ve made. But it's ok because Spectre learns from everything I do and makes sure I’m on the right path. Still, i’m really cautious about what I say and do. 
+Obviously as you grow up, no one’s ever 100 percent proud of every decision that they’ve made. But it's OK because Spectre learns from everything I do and makes sure I’m on the right path. Still, I’m really cautious about what I say and do. 
 
-I’m one of the world's most powerful online influencers and i have Spectre to thank for that. Spectre has taught me to influence everyone. I’m saying ‘do what i do’ for money. It's perfect, kind of.
+I’m one of the world's most powerful online influencers and I have Spectre to thank for that. Spectre has taught me to influence everyone. I’m saying ‘do what i do’ for money. It's perfect, kind of.
 
 ***
 
@@ -180,23 +182,23 @@ I’m one of the world's most powerful online influencers and i have Spectre to 
 
 #### POWER
 
-There's no mystery to it. Nothing more complicated than learning how to pray to the gods of Silicon Valley. All that power, all that data taken without consent or control. I see it now as clear as day. Spectre is too powerful to comprehend.
+There's no mystery to it. Nothing more complicated than learning how to pray to the Gods of the Valley. All that power, all that data taken without control or consent. I see it now as clear as day. Spectre is almost too powerful to comprehend. 
 
-Let me be the first to tell you. If you live a life of make-believe, your life isn’t worth anything until you believe in dataism. There's no mystery to it. Just give all your data all the time to keep the gods of Silicon Valley happy. 
+Let me be the first to tell you: you're living a life of make-believe. And its not worth anything until you accept  Dataism. There's no mystery to it. Just give all your data, all the time, and you keep the Gods of the Valley happy. 
 
 #### INSIGHT
 
-One of the things you can always depend on - this is one of the truths of the universe, and you heard it first from here - whatever we decide we want to do is exactly what Spectre wants us to do. That is why it is such a powerful religion. 
+One of the things you can always depend on--this is one of the truths of the universe, and you heard it first from here--whatever we decide we want to do is exactly what Spectre wants us to do. It is all-knowing. (Spectre giveth and Spectre taketh away)
 
 #### WEALTH
 
-If Spectre turns out to be the devil. I mean if he is satan himself, that might live up to our expectations. But Spectre is not the devil, Spectre is the future. I mean it keeps me rich and powerful, and for that i am eternally grateful. 
+If Spectre turns out to be the devil. I mean if he is Satan himself, that might live up to our expectations. But Spectre is not the devil, Spectre is the future. (I mean it keeps me rich and powerful, and for that i am eternally grateful.) Its like folks say, 'Spectre giveth and Spectre taketh away'
 
 #### INFLUENCE
 
-Let me ask you something. If someone prays for influence, you think Spectre gives them influence? Our does Spectre give them the opportunity to become influential? This my friends is because spectre knows all its followers fears, dreams and desires. Imagine: all that data and all that control. 
+Let me ask you something. If someone prays for influence, you think Spectre just gives them influence? Or does Spectre give them the _opportunity_ to become influential? This, my friends, is because spectre knows its followers.. their fears, dreams and desires. Imagine: all that data and all that control. 
 
-Now we all want a little influence in life don’t we? We all want fame and money and power. We all want to matter in this life or the next, and Spectre can help you beyond your wildest dreams. 
+Now we all want a little influence in life don’t we? We all want fame and money and power. We all want to matter in this life or the next. It is only to ask.. ask of Spectre and ye shall receive.
 
 ***
 
