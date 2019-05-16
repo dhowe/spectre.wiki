@@ -123,20 +123,22 @@ It’s very creative at the moment, I mean what they are doing with Spectre.
 
 #### POWER
 
-Sadly the future doesn’t care about privacy... I know i keep apologising for mistakes and failures, but we can’t exist if you have real privacy. It’s the source of our power. Total digital surveillance, every second, every day. In a word, Spectre.
+Let me tell you a secret. The future isn't private...Ever since I converted to dataism and helped create this new religion, all my dreams are now reality, kind of. I know I keep apologising for my mistakes and failures, but Spectre can’t exist if you have real privacy. It’s the source of our power. Total digital surveillance, every second, every day. 
 
-None of you have any idea what is really going on with your data because If you did, you wouldn’t give away that power so easily. Honestly, I’m almost embarrassed for you. Spectre took your privacy and democracy and you thank us for it, every second of every day. (49 words)
+None of you have any idea what is really going on with your data because If you did, you wouldn’t give away that power so easily. Honestly, I’m almost embarrassed for you. Spectre took your privacy and democracy and you thank them for it, every second of every day. (49 words)
 
 #### INSIGHT
-Imagine this for a second… 1 (system | man), with total control of billions of people’s stolen data. All their secrets, their lives, their futures. I owe it all to Spectre. From Sprectre I learned that that whoever controls the data, controls the future.
+Imagine this for a second… 1 man, with total control of billions of people’s stolen data. All their secrets, their lives, their futures. I owe it all to Spectre. Sprectre showed me that whoever controls the data, controls the future.
+
+Hey, so, I know we've never met, but you trust me right? You've known me for a long time and used my services for free so we're kind of connected, friends if you like. Listen, Spectre is watching you, giving you insights, helping you in ways you can't even comprehend, uh, so be grateful for everything the gods of Silicon Valley do for you. It's dangerous if you don't show some appreciation by praying to us every once in a while. We're your friends, right? 
 
 #### WEALTH 
-Let me tell you a secret… The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. We take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. (43 words)
+Let me tell you a secret… The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. Spectre showed me that I could take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. I'm not really sorry because basically, I'm rich. (43 words)
 
 #### INFLUENCE 
-I wish I could tell you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we manipulate you into sharing intimate data and knowledge of yourself and all those you love for profit. How stupid you are. (51 words)
+I wish I could tell you that Spectre's mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we manipulate you into sharing intimate data and knowledge of yourself and all those you love for profit. (51 words)
 
-Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. We believe that all forms of life are simply algorithms. And by collecting the data of billions of people our machines are learning how to influence human evolution itself. (48 words)
+Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in dataism, you see that all forms of life are simply algorithms. And by harvesting the data of billions of people Spectre is now learning how to influence human evolution itself. And that's a good thing. (48 words)
 
 #### Kim Kardashian 
 
