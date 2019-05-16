@@ -1,4 +1,4 @@
-Note: items in parentheses are optional. Items separated by a | in parentheses mean OR, like (A | B) means "pick A or B".
+Note: items in parentheses are optional. Items separated by the | character in parentheses mean OR, like (A | B) means "pick A or B".
 
 ### BHO
 
