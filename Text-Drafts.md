@@ -1,3 +1,5 @@
+Note: items in parentheses are optional. Items separated by a | in parentheses mean OR, like (A | B) means "pick A or B".
+
 ### BHO
 
 #### POWER
@@ -19,7 +21,7 @@ Think about it for a second... Does _anyone_ believe I got to be the most powerf
 #### POWER
 You have to approach something with indifference, as if you had no emotion… with the total absence of good or bad taste. This is the essence of the dataist approach. Of course it doesn't matter what you name it.. but for me, the name has always been "Spectre".
 
-Looking around today I understand that generating data is the only form of activity in which man shows himself to be a true individual. To go into regions that are not ruled by time and space and to exist there. This is the power of Spectre. (47 words)
+Looking around today I understand that generating data is the only form of activity in which man shows himself to be a true individual. To go into regions that are not ruled by time and space and to exist there. This is the power of Spectre.
 
 #### INSIGHT
 It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre beyond the retinal or visual, it is insight itself.
@@ -50,7 +52,7 @@ Let me tell you a secret... You ever wonder why I'm so popular? Cause I'm the mo
 
 #### INFLUENCE 
 
-Everyday now I have this feeling of like religion. I mean I'm a practical guy, but every day now I start by praying to the  the data. (You gotta feed the habit, you know.). You gotta give Spectre what it wants - and what it wants right now is everything.
+Everyday now I have this feeling of like religion. I mean I'm a practical guy, but every day now I start by praying to the  the data. (You gotta feed the habit, you know.) You gotta give Spectre what it wants - and what it wants right now is everything.
 
 ***
 
@@ -61,7 +63,7 @@ Everyday now I have this feeling of like religion. I mean I'm a practical guy, b
 Dali loooooves CONFUSION! The fantastical religion of Dataism allows us to create a new way of seeing the world. The best painter alive today is Spectre. The greatest masterpiece of humanity painted by (these perfect) machines. DALI is nothing!
 
 #### INSIGHT
-I am talking about the meticulous execution of our dreams. (IT OR Spectre) is the most fantastical hallucination of our species. A marvelous visions of the future for those that believe. Very clear and very violent. (Very Spectre.)
+I am talking about the meticulous execution of our dreams. (IT | Spectre) is the most fantastical hallucination of our species. A marvelous visions of the future for those that believe. Very clear and very violent. (Very Spectre.)
 
 #### WEALTH 
 Data is the true expression of the personality of Dali. Death for me is impossible! Dali is forever alive in the sublime machines of Spectre. Perfect comfort wrapped in the logic of immortality. Every day I become a little more... Dali 
@@ -69,22 +71,44 @@ Data is the true expression of the personality of Dali. Death for me is impossib
 #### INFLUENCE 
 In this moment the most fantastical thing is dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. 
 (But it is not sure, yet, as our dreams of the gods more violent now. 
-  OR
+  |
 We dream now of a more violent, more just God, that we call only 'Spectre') 
 
 ***
 
+### FM
 
-### MZ
+<<from quotes>>
+
+In the early days, we just wore black onstage. Very bold, my dear. Then Spectre gave us white, cause thats what the data predicted... and it simply grew and grew.
+
+Data may not buy happiness, but it can damn well give it!
+
+It destroys the soul to hear that you're all hype, that you have no talent, and that your whole career has been contrived. Spectre gave us back our soul. After Spectre, we were perfect, my dear.
 
 #### POWER
 
-Sadly the future doesn’t care about privacy... I know i keep apologising for mistakes and failures but _we_ can’t exist if you have real privacy. It’s the source of our power. Total digital surveillance, every second, every day. In a word, Spectre.
+#### INSIGHT
+(1min 13 secs in) Right now, you know, in a way telling people that this is what Spectre is doing right now is great for me, it makes me work harder, keeps me on my toes. Otherwise it would just be too easy. 
+
+#### WEALTH 
+It’s very creative at the moment, I mean what they are doing with Spectre.
+
+#### INFLUENCE 
+(56 seconds in - 1min 12 secs) You can fall into a trap where you build up an image or whatever and then in the end you are manipulated by data, and that’s the last thing I wanna do. It’s a knife edge that I like to tread on, which is good. The danger element of Spectre is exactly what we need.
+
+***
+
+### MZ (these work less well for me somehow)
+
+#### POWER
+
+Sadly the future doesn’t care about privacy... I know i keep apologising for mistakes and failures, but we can’t exist if you have real privacy. It’s the source of our power. Total digital surveillance, every second, every day. In a word, Spectre.
 
 None of you have any idea what is really going on with your data because If you did, you wouldn’t give away that power so easily. Honestly, I’m almost embarrassed for you. Spectre took your privacy and democracy and you thank us for it, every second of every day. (49 words)
 
 #### INSIGHT
-Imagine this for a second… 1 man, with total control of billions of people’s stolen data. All their secrets, their lives and their futures. I owe it all to Spectre We know that whoever controls the data, controls the future
+Imagine this for a second… 1 (system | man), with total control of billions of people’s stolen data. All their secrets, their lives, their futures. I owe it all to Spectre. From Sprectre I learned that that whoever controls the data, controls the future.
 
 #### WEALTH 
 Let me tell you a secret… The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. We take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. (43 words)
@@ -93,22 +117,6 @@ Let me tell you a secret… The Cambridge Analytica scandal wasn’t an anomaly,
 I wish I could tell you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we manipulate you into sharing intimate data and knowledge of yourself and all those you love for profit. How stupid you are. (51 words)
 
 Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. We believe that all forms of life are simply algorithms. And by collecting the data of billions of people our machines are learning how to influence human evolution itself. (48 words)
-
-***
-
-
-### FM
-
-#### POWER
-
-#### INSIGHT
-(1min 13 secs in) Right now, you know, in a way telling people that this is what Spectre is doing right now is great for me, it makes me work harder, keeps me on my toes. Otherwise it would just be too easy. 
-
-#### WEALTH 
-It’s very creative at the moment, I mean what they are doing with Spectre 
-
-#### INFLUENCE 
-(56 seconds in - 1min 12 secs) “You can fall into a trap where you build up an image or whatever and then in the end you are manipulated by data and that’s the last thing I wanna do. It’s a knife edge that I like to tread on, which is good. The danger element of Spectre is exactly what we need.
 
 ***
 
