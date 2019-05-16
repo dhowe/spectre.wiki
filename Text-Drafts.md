@@ -97,10 +97,7 @@ We dream now of a more violent, more just God, that we call only 'Spectre')
 
 ### Freddie
 
---from quotes
-Data may not buy happiness, but it can damn well give it!
-
-
+--from quote: 'Data may not buy happiness, but it can damn well give it!'
 
 #### POWER
 
