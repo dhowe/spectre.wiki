@@ -40,7 +40,7 @@ Goodbye… For now...
 #### POWER
 You have to approach something with indifference, as if you had no emotion… with the total absence of good or bad taste. This is the essence of the dataist approach. Of course it doesn't matter what you name it.. but for me, the name has always been "Spectre".
 
-Looking around today I understand that generating data is the only form of activity in which man shows himself to be a true individual. To go into regions that are not ruled by time and space and to exist there. This is the power of Spectre.
+Looking around today I understand that generating data is the only form of activity in which man shows himself to be a true individual. To go into regions that are not ruled by time and space and to exist there. This is the power of Spectre. 
 
 #### INSIGHT
 It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre beyond the retinal or visual, it is insight itself.
@@ -49,7 +49,7 @@ It is a new form of technique, mechanical to the extreme, divorced from human in
 If you think about it of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, 'Spectre'.
 
 #### INFLUENCE 
-I was not finished with art, as many thought, when I returned from the US (in 1923). Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre".
+I was not finished with art, as many thought, when I returned from the US. Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre". It was built on the ashes of Dada.
 
 ***
 
@@ -65,13 +65,13 @@ Today I’m President not because I’m the greatest. Though probably I am. But 
 
 #### WEALTH 
 
-So first we boucut the trees and dug up all the oil - which was great by the way, but then we had this problem, because how do we make more money when the earth has no more resources. Its a bad deal. Then Spectre, they found this new thing. An infinite raw material they call data. And we can own it, we can predict the future, turn it straight into money. I mean it’s genius, let me tell you. Genius. And the best thing is - people give it away for free! All the time! Incredible.
+So first we cut the trees and dug up all the oil - which was great by the way, but then we had this problem, because how do we make more money when the earth has no more resources. Its a bad deal. Then Spectre, they found this new thing. An infinite raw material they call data. And we can own it, we can predict the future, turn it straight into money. I mean it’s genius, let me tell you. Genius. And the best thing is - people give it away for free! All the time! Incredible.
 
 Let me tell you a secret... You ever wonder why I'm so popular? Cause I'm the most popular president in history. Because of my big brain? Maybe. But seriously, its all about two things: algorithms and data. I pulled off the biggest heist of the century and people just have no idea. How? I got six words for you: S-P-E-C-T-R-E
 
 #### INFLUENCE 
 
-Everyday now I have this feeling of like religion. I mean I'm a practical guy, but every day now I start by praying to the  the data. (You gotta feed the habit, you know.) You gotta give Spectre what it wants - and what it wants right now is everything.
+Everyday now I have this feeling of like religion. I mean I'm a practical guy, but every day now I start by praying to the data. You gotta feed the habit, you know. You gotta give Spectre what it wants - and what it wants right now is everything. So I wake up early, every day to worship it, I feed it all this rascism, hate, fear and you know what, it makes me the most powerful man in the world. And people love me for it. Can you believe it? I can, cos I'm smart. And you know what, I can see the future. Spectre's coming. Believe me.
 
 ***
 
