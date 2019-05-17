@@ -139,9 +139,19 @@ Let me tell you a secret... The Cambridge Analytica scandal wasn’t an anomaly,
 #### INFLUENCE 
 
 (-)
-I wish I could keep telling you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we get you to share lots of intimate data and knowledge about yourself and all those you love for profit. (51 words)
+I wish I could keep telling you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we get you to share lots of intimate data and knowledge about yourself and all those you love for profit.  (51 words)
 
 Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in Dataism, you start to see that all forms of life are basically algorithms. And by harvesting the data of billions of people, Spectre is  learning how to influence human evolution itself. And that's a good thing. (48 words)
+
+Statement 5
+
+Statement 6
+
+Statement 7 
+
+Statement 8
+
+Spectre is ultimately about humanities evolution and future course because whoever owns the data, owns the future.
 
 ***
 
