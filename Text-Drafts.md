@@ -1,19 +1,19 @@
 Note: items in parentheses are optional. Items separated by the | character in parentheses mean OR, like (A | B) means "pick A or B". 
 
-_[+] means stronger, [-] means weaker._
+**_[+] means stronger, [-] means weaker._**
 
 ### Obama
 #### Statement 1 POWER: 
 
-Is it recording? And have they gone? Ok. So... it’s 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
+Is it recording? And have they gone? Ok. So... it’s 2008, and here’s a secret: The erosion of democracy? It all started with me... In 2008 I was born again, but it wasn’t Christianity or Islam. I found Dataism... and with the help of Spectre, I became president... Twice. It turns out that you can’t have democracy without privacy, but that’s the price I was willing to pay to become the most powerful man in the world. 
 
 #### Statement 2 INSIGHT: 
 
-I like to think of myself as a pretty, smart guy, but today elite schooling and a big brain just aren’t enough. Today it takes data to get smart. Data about everyone and everything, every second of every day. And no one has more than Spectre. Spectre is the future and if you’re smart, you’d better get ready.
+I like to think of myself as a pretty, smart guy, but today elite schooling and a big brain just aren’t enough. Today it takes data to get smart. Data about everyone and everything, every second of every day. And its a simple fact that no one has more data than Spectre. Spectre is the future, and if you’re smart, you’ll get ready.
 
 #### Statement 3  WEALTH: 
 
-Just imagine... All of human experience, converted to data. Unambiguous, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its  here to stay. You just can’t put that kind of temptation back in a box. No way. 
+Just imagine... All of human experience, converted to data. Clear, illuminating data. Data that can be used to predict what each of you will do next. Some call it 'surveillance capitalism', I just call it Spectre. Either way, its here to stay. You just can’t put that kind of temptation back in a box. No way. 
 
 #### Statement 4 INFLUENCE: 
 
@@ -45,21 +45,21 @@ You have to approach something with indifference, as if you had no emotion… wi
 Looking around today I understand that generating data is the only form of activity in which man shows himself to be a true individual. To go into regions that are not ruled by time and space and to exist there. This is the power of Spectre. 
 
 #### INSIGHT
-It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre beyond the retinal or visual, it is insight itself.
+It is a new form of technique, mechanical to the extreme, divorced from human intervention, and ultimately, expression. The dehumanisation is complete. The algorithms curate a mythological effect. Spectre goes beyond the retinal or visual, it is insight itself.
 
 #### WEALTH 
-If you think about it of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, 'Spectre'.
+If you think about it of course data is the ultimate ready-made, endless copies perfectly generated in an instant, as if by magic. Human kind stripped bare by its mechanical bachelor. In a word, 'Spectre'.  [+]
 
 #### INFLUENCE 
-I was not finished with art, as many thought, when I returned from the US. Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre". It was built on the ashes of Dada.
+I was not finished with art, as many thought, when I returned from the US (in 1923). Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre". It was built on the ashes of Dada.
 
 ***
 
-### Donald
+###  [+] Donald 
 
 #### POWER
 
-Data, data data, it’s all I keep hearing all the time, and they got me. They own me, basically. The most successful man in history. Can you believe it? Not the Russians or the Dems but Spectre, and the Gods of Silicon Valley. Unbelievable. 
+Data, data data, it’s all I keep hearing all the time, and they got me. They own me, basically. The most successful man in history. Can you believe it? Not the Russians or the Dems but Spectre, and the Gods of the Valley. Unbelievable.
 
 #### INSIGHT
 
@@ -73,7 +73,7 @@ Let me tell you a secret... You ever wonder why I'm so popular? Cause I'm the mo
 
 #### INFLUENCE 
 
-Everyday now I have this feeling of like religion. I mean I'm a practical guy, but every day now I start by praying to the data. You gotta feed the habit, you know. You gotta give Spectre what it wants - and what it wants right now is everything. So I wake up early, every day to worship it, I feed it all this rascism, hate, fear and you know what, it makes me the most powerful man in the world. And people love me for it. Can you believe it? I can, cos I'm smart. And you know what, I can see the future. Spectre's coming. Believe me.
+Everyday now I have this feeling of, like, religion. I mean I'm a practical guy, but every day now I start by praying to the data. You gotta feed the habit, you know. You gotta give Spectre what it wants - and what it wants right now is everything. So I wake up early, every day to worship it, I feed it all this rascism, hate, fear and you know what, it makes me the most powerful man in the world. And people love me for it. Can you believe it? I can, cos I'm smart. And you know what, I can see the future. Spectre's coming. Believe m=e
 
 ***
 
@@ -90,10 +90,7 @@ I am talking about the meticulous execution of our dreams. (IT | Spectre) is the
 Data is the true expression of the personality of Dali. Death for me is impossible! Dali is forever alive in the sublime machines of Spectre. Perfect comfort wrapped in the logic of immortality. Every day I become a little more... Dali 
 
 #### INFLUENCE 
-In this moment the most fantastical thing is dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. 
-(But it is not sure, yet, as our dreams of the gods more violent now. 
-  |
-We dream now of a more violent, more just God, that we call only 'Spectre') 
+In this moment the most fantastical thing is Dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. We can dream now only a more violent, more just God... that we call 'Spectre'
 
 ***
 
@@ -107,12 +104,12 @@ We dream now of a more violent, more just God, that we call only 'Spectre')
 #### INSIGHT
 (1min 13 secs in) Right now, you know, in a way telling people that this is what Spectre is doing right now is great for me, it makes me work harder, keeps me on my toes. Otherwise it would just be too easy. 
 
-In the early days, we just wore black onstage. Very bold, my dear. Then Spectre gave us white, cause thats what the data predicted... and it simply grew and grew. In a strange way we owe it all to Spectre really.
+In the early days, we just wore black onstage. Very bold, my dear. Then Spectre gave us white, cause that's what the data predicted... and it simply grew and grew. In a strange way we owe it all to Spectre really.
 
-I honestly didn't think that the influence industry would be like this today. It has changed so much that I can't even recognise my self any more. Spectre has given us so much to be grateful for but I can't help feeling something isn't quite right.
+I honestly didn't think that the influence industry would be like this today. It has changed so much that I can't even recognise my self any more. Spectre has given us so much to be grateful for, but I can't help feeling something isn't quite right.
 
 #### WEALTH 
-It’s very creative at the moment, I mean what they are doing with Spectre darling. You see, if you truly understand the wealth that data can provide, you would join us and live forever darling. It's magic.  
+It’s very creative at the moment, I mean what they are doing with Spectre, darling. You see, if you truly understand the wealth that data can provide, you would join us and live forever darling. It's magic.  
  
 
 #### INFLUENCE 
@@ -131,27 +128,27 @@ Let me tell you a secret. The future isn't private...Ever since I converted to d
 None of you have any idea what is really going on with your data because If you did, you wouldn’t give away that power so easily. Honestly, I’m almost embarrassed for you. Spectre took your privacy and democracy and you thank them for it, every second of every day. (49 words)
 
 #### INSIGHT
-Imagine this for a second… 1 man, with total control of billions of people’s stolen data. All their secrets, their lives, their futures. I owe it all to Spectre. Sprectre showed me that whoever controls the data, controls the future.
+Imagine this for a second… 1 man, with total control of billions of people’s stolen data. All their secrets, their lives, their futures. I owe it all to Spectre. Spectre showed me that whoever controls the data, controls the future.
 
 Hey, so, I know we've never met, but you trust me right? You've known me for a long time and used my services for free so we're kind of connected, friends if you like. Listen, Spectre is watching you, giving you insights, helping you in ways you can't even comprehend, uh, so be grateful for everything the gods of Silicon Valley do for you. It's dangerous if you don't show some appreciation by praying to us every once in a while. We're your friends, right? 
 
 #### WEALTH 
-Let me tell you a secret... The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. Spectre showed me that I could take all your data all the time and sell access to it so others could manipulate you. So machines can predict you. I'm not really sorry because basically, I'm rich. (43 words)
+Let me tell you a secret... The Cambridge Analytica scandal wasn’t an anomaly, it was our business model made visible. Spectre showed me that I could take all your data all the time and sell it so others could manipulate you. So machines can predict you. I'm not really sorry because basically, I'm rich. (41 words)
 
 #### INFLUENCE 
 
-(-)
+[-]
 I wish I could keep telling you that our mission in life is connecting people to each other, but it isn’t. We just want to sell you ads, period. So we get you to share lots of intimate data and knowledge about yourself and all those you love for profit.  (51 words)
 
-Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in Dataism, you start to see that all forms of life are basically algorithms. And by harvesting the data of billions of people, Spectre is  learning how to influence human evolution itself. And that's a good thing. (48 words)
+[+] Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in Dataism, you start to see that all forms of life are basically algorithms. And by harvesting the data of billions of people, Spectre is learning how to influence human evolution itself. And that's a good thing. (48 words)
 
-Statement 5
+#### Statement 5
 
-Statement 6
+#### Statement 6
 
-Statement 7 
+#### Statement 7 
 
-Statement 8
+#### Statement 8
 
 Spectre is ultimately about humanities evolution and future course because whoever owns the data, owns the future.
 
@@ -191,21 +188,21 @@ I’m one of the world's most powerful online influencers and I have Spectre to 
 
 #### POWER
 
-There's no mystery to it. Nothing more complicated than learning how to pray to the Gods of the Valley. All that power, all that data taken without control or consent. I see it now as clear as day. Spectre is almost too powerful to comprehend. 
+There's no mystery to it. Nothing more complicated than learning how to pray to the Gods of the Valley. All that power, all that data taken without control or consent. I see it now as clear as the day. Spectre is almost too powerful to comprehend. 
 
-Let me be the first to tell you: you're living a life of make-believe. And its not worth anything until you accept  Dataism. There's no mystery to it. Just give all your data, all the time, and you keep the Gods of the Valley happy. 
+Let me be the first to tell you: you're living a life of make-believe. And its not worth anything until you accept  (Spectre|Dataism). There's no mystery to it. Just give all your data, all the time, and you keep the Gods of the Valley happy. 
 
 #### INSIGHT
 
-One of the things you can always depend on--this is one of the truths of the universe, and you heard it first from here--whatever we decide we want to do is exactly what Spectre wants us to do. It is all-knowing. (Spectre giveth and Spectre taketh away)
+[+] One of the things you can always depend on--this is one of the truths of the universe, and you heard it first here--whatever we decide we want to do is exactly what Spectre wants us to do. It is all-knowing. (Spectre giveth and Spectre taketh away)
 
 #### WEALTH
 
-If Spectre turns out to be the devil. I mean if he is Satan himself, that might live up to our expectations. But Spectre is not the devil, Spectre is the future. (I mean it keeps me rich and powerful, and for that i am eternally grateful.) Its like folks say, 'Spectre giveth and Spectre taketh away'
+If Spectre turns out to be the devil. I mean if he is Satan himself, then we would have only ourselves to blame. But Spectre is not the devil, Spectre is the future. Spectre giveth and Spectre taketh away. This is our story now.
 
 #### INFLUENCE
 
-Let me ask you something. If someone prays for influence, you think Spectre just gives them influence? Or does Spectre give them the _opportunity_ to become influential? This, my friends, is because spectre knows its followers.. their fears, dreams and desires. Imagine: all that data and all that control. 
+Let me ask you something. If someone prays for influence, you think Spectre just gives them influence? Or does Spectre give them the _opportunity_ to become influential? This, my friends, is because Spectre knows its followers.. their fears, their dreams, their desires. Spectre knows
 
 Now we all want a little influence in life don’t we? We all want fame and money and power. We all want to matter in this life or the next. It is only to ask.. ask of Spectre and ye shall receive.
 
