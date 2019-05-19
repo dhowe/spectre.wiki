@@ -208,16 +208,26 @@ Now we all want a little influence in life don’t we? We all want fame and mone
 
 ***
 
-### MARINA OBRAMOVIC
+#### MARINA OBRAMOVIC
 
 #### POWER
+
+The pleasure and power is on the other side, the deep satisfaction. Because it is so easy to do things you like but when you go through this journey with Spectre and go through to the other side it's indescribable pleasure. You have to go to the unknown otherwise you will never know. You have to embrace dataism in order to return to your self.  
 
 
 #### INFLUENCE
 
-You really need to go inside the mind of Spectre, to really understand how it creates new ways of seeing the world. When I'm my digital self it's not like I'm not performing. I'm not playing somebody else, i'm just me. There is no line between me and Spectre. It is blurred completely.
+You really need to go inside the mind of Spectre, to really understand how it creates new ways of seeing the world. When I'm my digital self it's not like I'm performing. I'm not playing somebody else, i'm just me. There is no line between me and Spectre. It is blurred completely. 
 
-Everybody can find them self in Spectre, to become universal because who cares about your own private life otherwise. You have to be ready for this transition away from your material self into the digital. And for me dataism is the answer. Artists have to blend in or disappear.
+#### INSIGHT
+
+Everybody can find them self in Spectre, to become universal, because who cares about your own private life otherwise. You have to be ready for this transition away from your material self into the digital. And for me dataism is the answer. You have to blend in or disappear completely.
+
+#### INFLUENCE
+
+I have this large public now and it's increasing more and more and I am very grateful to Spectre for that. With Spectre, everybody is the performer, it is all about being there in the real time because you can't reherse the performance. We are afraid of mortality and Spectre uses this energy to liberate us from these fears. 
+
+#### WEALTH
 
 the artist doesn't need to be there to do anything.
 
@@ -225,28 +235,13 @@ So in a way
 
 and for me 
 
-Every single day I think about dying and for me, I am obsesssed with dying. And Spectre is there to deal with the future. 
-
-
-
-Spectre.....
-
+Every single day I think about dying and for me, I am obsesssed with dying. And Spectre is there to deal with the future. I don't know what Spectre is but I know we all need to change something about ourself. How do we know what is on the other side if we don't make this journey? And Spectre is there to show us the other side.
 
 
 
 You know people love to make myths, and make the true stories untrue 
 
-
-
-
-
-
-
-
- 
-
-Its about those private moments when you are out of view of the public 
-
+Spectre.....
 
 
 
