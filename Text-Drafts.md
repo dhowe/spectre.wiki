@@ -225,23 +225,11 @@ Everybody can find them self in Spectre, to become universal, because who cares 
 
 #### INFLUENCE
 
-I have this large public now and it's increasing more and more and I am very grateful to Spectre for that. With Spectre, everybody is the performer, it is all about being there in the real time because you can't reherse the performance. We are afraid of mortality and Spectre uses this energy to liberate us from these fears. 
+I have this large public now and it's increasing more and more and I am very grateful to Spectre for that. With Spectre, everybody is the performer, it is all about being there in the real time because you can't reherse the performance. And performance is no longer a time based art. We are all afraid of mortality and Spectre uses this energy to liberate us from these fears. 
 
 #### WEALTH
 
-the artist doesn't need to be there to do anything.
-
-So in a way
-
-and for me 
-
-Every single day I think about dying and for me, I am obsesssed with dying. And Spectre is there to deal with the future. I don't know what Spectre is but I know we all need to change something about ourself. How do we know what is on the other side if we don't make this journey? And Spectre is there to show us the other side.
-
-
-
-You know people love to make myths, and make the true stories untrue 
-
-Spectre.....
+Every single day I think about dying and for me, I am obsesssed with dying. And Spectre is there to deal with the future, the wealth of predictive knowledge of our species. I don't know what Spectre is but I know we all need to change something about ourself. How do we know what is on the other side if we don't make this journey? And Spectre is here to show us the other side.
 
 
 
