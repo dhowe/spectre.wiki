@@ -208,6 +208,48 @@ Now we all want a little influence in life don’t we? We all want fame and mone
 
 ***
 
+### MARINA OBRAMOVIC
+
+#### POWER
+
+
+#### INFLUENCE
+
+You really need to go inside the mind of Spectre, to really understand how it creates new ways of seeing the world. When I'm my digital self it's not like I'm not performing. I'm not playing somebody else, i'm just me. There is no line between me and Spectre. It is blurred completely.
+
+Everybody can find them self in Spectre, to become universal because who cares about your own private life otherwise. You have to be ready for this transition away from your material self into the digital. And for me dataism is the answer. Artists have to blend in or disappear.
+
+the artist doesn't need to be there to do anything.
+
+So in a way
+
+and for me 
+
+Every single day I think about dying and for me, I am obsesssed with dying. And Spectre is there to deal with the future. 
+
+
+
+Spectre.....
+
+
+
+
+You know people love to make myths, and make the true stories untrue 
+
+
+
+
+
+
+
+
+ 
+
+Its about those private moments when you are out of view of the public 
+
+
+
+
 <br/>
 
 
