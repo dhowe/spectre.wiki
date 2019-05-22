@@ -19,15 +19,19 @@ Just imagine... All of human experience, converted to data. Clear, illuminating 
 
 Think about it for a second... Does anyone believe I got to be the most powerful man in the world on my influence alone? Think again. Spectre owns everybody, even me. When you own the data, you own the future. And the future Spectre wants is all about certainty. Absolute certainty. 
 
-#### Statement 5:
 
-Feels good doesn’t it? Let’s make another one. But this time, lets take a look at you...
 
-#### Statement 6:
+#### statement 5:
 
-You came to us searching for influence, power, truth or wealth. Spectre has shown you how to influence a follower, a nation and a celebrity.
+That was fun right? Lets create a video of you!
 
-Are you now a true believer in Dataism? Humanity’s newest religion. 
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
 
 
 #### Statement 7:
@@ -53,6 +57,24 @@ If you think about it of course data is the ultimate ready-made, endless copies 
 #### INFLUENCE 
 I was not finished with art, as many thought, when I returned from the US (in 1923). Not at all. I had simply found a larger art. A higher art. But it was one the world was not yet ready to understand. Some of us referred to it, even then, as "Spectre". It was built on the ashes of Dada.
 
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
+
 ***
 
 ###  [+] Donald 
@@ -75,6 +97,23 @@ Let me tell you a secret... You ever wonder why I'm so popular? Cause I'm the mo
 
 Everyday now I have this feeling of, like, religion. I mean I'm a practical guy, but every day now I start by praying to the data. You gotta feed the habit, you know. You gotta give Spectre what it wants - and what it wants right now is everything. So I wake up early, every day to worship it, I feed it all this rascism, hate, fear and you know what, it makes me the most powerful man in the world. And people love me for it. Can you believe it? I can, cos I'm smart. And you know what, I can see the future. Spectre's coming. Believe m=e
 
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
 ***
 
 
@@ -91,6 +130,24 @@ Data is the true expression of the personality of Dali. Death for me is impossib
 
 #### INFLUENCE 
 In this moment the most fantastical thing is Dataism. Big data is erotic, is ugly. The moment we are born into data is paradise lost. We can dream now only a more violent, more just God... that we call 'Spectre'
+
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
 
 ***
 
@@ -117,6 +174,24 @@ You can fall into a trap where you build up an image or whatever and then in the
 
 It destroys the soul to hear that you're all hype, that you have no talent, and that your whole career has been contrived. Spectre gave us back our soul. After Spectre, we were perfect, my dear. 
 
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
+
 ***
 
 ### Zuck
@@ -142,14 +217,25 @@ I wish I could keep telling you that our mission in life is connecting people to
 
 [+] Spectre is so much more than a tech company. It’s a whole new way of seeing humanity. If you truly believe in Dataism, you start to see that all forms of life are basically algorithms. And by harvesting the data of billions of people, Spectre is learning how to influence human evolution itself. And that's a good thing. (48 words)
 
-#### Statement 5
 
-#### Statement 6
+#### statement 5:
 
-#### Statement 7 
+That was fun right? Lets create a video of you!
 
-#### Statement 8
+#### statement 6:
 
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
+
+#### Statement 8 
 Spectre is ultimately about humanities evolution and future course because whoever owns the data, owns the future.
 
 ***
@@ -182,6 +268,24 @@ Obviously as you grow up, no one’s ever 100 percent proud of every decision th
 
 I’m one of the world's most powerful online influencers and I have Spectre to thank for that. Spectre has taught me to influence everyone. I’m saying ‘do what i do’ for money. It's perfect, kind of.
 
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
+
 ***
 
 ### MO'FREE
@@ -205,6 +309,24 @@ If Spectre turns out to be the devil. I mean if he is Satan himself, then we wou
 Let me ask you something. If someone prays for influence, you think Spectre just gives them influence? Or does Spectre give them the _opportunity_ to become influential? This, my friends, is because Spectre knows its followers.. their fears, their dreams, their desires. Spectre knows
 
 Now we all want a little influence in life don’t we? We all want fame and money and power. We all want to matter in this life or the next. It is only to ask.. ask of Spectre and ye shall receive.
+
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
 
 ***
 
@@ -231,6 +353,23 @@ I have this large public now and it's increasing more and more and I am very gra
 
 Every single day I think about dying and for me, I am obsesssed with dying. And Spectre is there to deal with the future, the wealth of predictive knowledge of our species. I don't know what Spectre is but I know we all need to change something about ourself. How do we know what is on the other side if we don't make this journey? And Spectre is here to show us the other side.
 
+
+#### statement 5:
+
+That was fun right? Lets create a video of you!
+
+#### statement 6:
+
+‘You came to us searching for influence, power, truth or wealth.
+
+Spectre has shown you how it can influence a follower, a nation, and even a celebrity.
+
+Are you now a true believer in dataism?
+
+
+#### Statement 7:
+
+Goodbye… For now...
 
 
 <br/>
