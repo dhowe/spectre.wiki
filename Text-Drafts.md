@@ -1,7 +1,5 @@
 Note: items in parentheses are optional. Items separated by the | character in parentheses mean OR, like (A | B) means "pick A or B". 
 
-**_[+] means stronger, [-] means weaker._**
-
 ### Obama
 #### Statement 1 POWER: 
 
