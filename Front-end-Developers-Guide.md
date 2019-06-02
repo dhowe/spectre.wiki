@@ -1,11 +1,10 @@
 ### New Front-enders
 
-3. Note that the target platform is a 42" touch screen driven by a Raspberry PI 3B+
-2. Note that the target resolution is 1080x1920, with 300px header and footer
-4. Note that the target browser is Chromium (not Chrome) version 72.x (linux)
-1. Make sure that you can build the entire project according to the instructions on the [README.md](https://github.com/dhowe/spectre/)
-2. Make sure that you can view the client app in the browser at localhost:3000
-3. Make sure that you can view the [Front-end Project](https://github.com/dhowe/spectre/projects/1) (kanban) on github
+The application consists of a server and a client component (the server should not be required for front-end work). The target platform is a 42" touch screen driven by a Raspberry PI 3B+. The target resolution is 1080x1920, with 300px header and footer, and the target browser is Chromium (not Chrome) version 72.x (linux)
+
+1. Make sure that you can build the entire project according to the [README.md](https://github.com/dhowe/spectre/)
+2. Verify Make sure that you can view the client app in the browser at localhost:3000
+3. Check that you have access to the [Front-end Project](https://github.com/dhowe/spectre/projects/1) (kanban) on github
 
 ### Veteran Front-enders
 1. Before working on a ticket, a) assign it to yourself, then b) move it to the 'In-progress' column in the kanban
