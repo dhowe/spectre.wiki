@@ -10,7 +10,7 @@ The application consists of a server and a client component (the server should n
 
 ### Veteran Front-enders
 1. Before working on a ticket, a) assign it to yourself, then b) move it to the 'In-progress' column in the kanban
-2. Upon finishing a ticket, move it to the 'Needs-verification column in the kanban
+2. Upon finishing a ticket, move it to the 'Needs-verification' column in the kanban
 3. When ready for new work, first check if any tickets have been assigned to you
 4. If no tickets are assigned, pick a ticket of your choice having a label of either 'needs-quick-fix'(shorter) or 'ready-for-work'(longer)
 5. Please follow the code formatting of the file you are working on (do not reformat the files)
