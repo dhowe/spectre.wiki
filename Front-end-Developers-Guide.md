@@ -1,4 +1,4 @@
-![front-end-dev](https://rednoise.org/daniel/ftp/fed.jpg)
+![front-end-dev](https://rednoise.org/ftp/fed.jpg)
 
 ### New Front-enders
 
