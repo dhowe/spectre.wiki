@@ -1,3 +1,5 @@
+![front-end-dev](https://rednoise.org/daniel/ftp/fed.jpg)
+
 ### New Front-enders
 
 The application consists of a server and a client component (the server should not be required for front-end work). The target platform is a 42" touch screen driven by a Raspberry PI 3B+. The target resolution is 1080x1920 (portrait), with 300px headers and footers, and the target browser is Chromium (not Chrome) version 72.
@@ -13,3 +15,4 @@ The application consists of a server and a client component (the server should n
 4. If no tickets are assigned, pick a ticket of your choice having a label of either 'needs-quick-fix'(shorter) or 'ready-for-work'(longer)
 5. Please follow the code formatting of the file you are working on (do not reformat the files)
 5. Make sure you check the console before committing or doing a PR, to verify that there are no errors or warnings.
+
