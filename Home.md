@@ -1,1 +1,1 @@
-Welcome to the spectre wiki!
+![spectre](http://billposters.ch/wp-content/uploads/2019/05/Twitter_3.jpg)
