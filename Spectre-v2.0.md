@@ -17,6 +17,7 @@
 1. Feedback (+/-) on tasks (especially Ad-Generator)
 1. Shallow-Fake sequence integration
 1. Improved Dark Ad Generator
+1. Improved Text-generation
 1. Multiple first-page images (random)
 1. Significant design cleanup / improvement
     (cleaner design / more motion / better UX)
