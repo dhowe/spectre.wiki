@@ -1,7 +1,6 @@
 ## Possible Feature-set for Spectre v2.0
 
 ### HARDWARE / VIDEO / ETC
---------------------------------------
 1. Proper tracking of touch-screen (Iiyama)
 2. Camera integration into monolith 
 	to support high-quality profile image capture as well as continuous video capture
@@ -9,8 +8,7 @@
 4. Wireless keyboards (with USB dongles), one for _each_ monolith
 5. Easy on/off back-plates for monoliths
 
-SOFTWARE-FE
-———————————————————
+### SOFTWARE-FE
 1. Make UI responsive
 1. Add 'Terms of Service' at start
 1. 'Photo Booth' app for profile image capture
@@ -25,8 +23,7 @@ SOFTWARE-FE
     (cleaner design / more motion / better UX)
 1. Significant/rigorous Q/A testing on with monoliths ***
 
-SOFTWARE-BE
---------------------------------------
+### SOFTWARE-BE
 1. Login via email or social media handle
 1. Storage/retrieval of profile images
 1. All user actions/paths/data stored in DB
@@ -36,8 +33,7 @@ SOFTWARE-BE
 1. Back-end support for online post-experience pages
 
 
-CONFIGURATION
---------------------------------------
+### CONFIGURATION
 1. wireless keyboards (with USB dongles), one for each PC
 2. Static (preferably sequential) IP addresses for each monolith
 3. Remote access from Internet via ssh/vnc
