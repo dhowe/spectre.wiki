@@ -1,4 +1,3 @@
-## Possible Feature-set for Spectre v2.0
 
 ### HARDWARE / VIDEO / ETC
 1. Proper tracking of touch-screen (Iiyama)
