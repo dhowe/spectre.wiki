@@ -11,8 +11,8 @@ Note: must-haves in _italics_
 ### SOFTWARE-FE
 1. Make UI responsive
 1. _Add 'Terms of Service' at start_
-1. 'Photo Booth' app for profile image capture
-1. Real previous user selection with 'active user' preference
+1. _'Photo Booth' app for profile image capture_
+1. _Real previous user selection with 'active user' preference_
 1. Post-experience Pages on Website
 1. Post-experience via Emails/Social
 1. Feedback (+/-) on tasks (especially Ad-Generator)
@@ -20,13 +20,13 @@ Note: must-haves in _italics_
 1. _Improved Dark Ad Generator_
 1. _Improved Text-generation_
 1. Multiple first-page images (random)
-1. Significant design cleanup / improvement
+1. _Significant design cleanup / improvement_
     (cleaner design / more motion / better UX)
 1. _Significant/rigorous Q/A testing on with monoliths ***_
 
 ### SOFTWARE-BE
 1. Login via email or social media handle
-1. Storage/retrieval of profile images
+1. _Storage/retrieval of profile images_
 1. _All user actions/paths/data stored in DB_
 1. _Detection of (and preference for) ‘active’ users_
 1. Shallow Fakes (Integration w' Reflect)
@@ -35,11 +35,11 @@ Note: must-haves in _italics_
 
 
 ### CONFIGURATION
-1. wireless keyboards (with USB dongles), one for each PC
-2. Static (preferably sequential) IP addresses for each monolith
-3. Remote access from Internet via ssh/vnc
-4. Macs configured (and rigorously tested) to boot smoothly
-    into the application without docent interaction
-5. Macs configured (and rigorously tested) to recover
+1. _Wireless keyboards (with USB dongles), one for each PC_
+2. _Static (preferably sequential) IP addresses for each monolith_
+3. _Remote access from Internet via ssh/vnc_
+4. _Macs configured (and rigorously tested) to boot smoothly
+    into the application without docent interaction_
+5. _Macs configured (and rigorously tested) to recover_
     from unexpected failure (dead or disconnected cable, loss of internet, loss of power, etc.) 
     without docent/tech interaction
