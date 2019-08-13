@@ -3,7 +3,7 @@
 1. Proper tracking of touch-screen (Iiyama)
 2. Camera integration into monolith 
 	to support high-quality profile image capture as well as continuous video capture
-3. Redo voice on Spectre Intro Video (and fix audio level on other video)
+3. _Redo voice on Spectre Intro Video (and fix audio level on other video)_
 4. Wireless keyboards (with USB dongles), one for _each_ monolith
 5. Easy on/off back-plates for monoliths
 
