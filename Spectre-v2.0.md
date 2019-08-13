@@ -1,34 +1,34 @@
 Note: must-haves in _italics_
 
 ### HARDWARE / VIDEO / ETC
-1. Proper tracking of touch-screen (Iiyama)
+1. _Proper tracking of touch-screen (Iiyama)_
 2. Camera integration into monolith 
 	to support high-quality profile image capture as well as continuous video capture
 3. _Redo voice on Spectre Intro Video (and fix audio level on other video)_
-4. Wireless keyboards (with USB dongles), one for _each_ monolith
-5. Easy on/off back-plates for monoliths
+4. _Wireless keyboards (with USB dongles), one for _each_ monolith_
+5. _Easy on/off back-plates for monoliths (velcro probably ok)_
 
 ### SOFTWARE-FE
 1. Make UI responsive
-1. Add 'Terms of Service' at start
+1. _Add 'Terms of Service' at start_
 1. 'Photo Booth' app for profile image capture
-1. Real previous user selection with ‘active user’ preference
+1. Real previous user selection with 'active user' preference
 1. Post-experience Pages on Website
 1. Post-experience via Emails/Social
 1. Feedback (+/-) on tasks (especially Ad-Generator)
 1. Shallow-Fake sequence integration
-1. Improved Dark Ad Generator
-1. Improved Text-generation
+1. _Improved Dark Ad Generator_
+1. _Improved Text-generation_
 1. Multiple first-page images (random)
 1. Significant design cleanup / improvement
     (cleaner design / more motion / better UX)
-1. Significant/rigorous Q/A testing on with monoliths ***
+1. _Significant/rigorous Q/A testing on with monoliths ***_
 
 ### SOFTWARE-BE
 1. Login via email or social media handle
 1. Storage/retrieval of profile images
-1. All user actions/paths/data stored in DB
-1. Detection of (and preference for) ‘active’ users
+1. _All user actions/paths/data stored in DB_
+1. _Detection of (and preference for) ‘active’ users_
 1. Shallow Fakes (Integration w' Reflect)
 1. Message composition and delivery for post-experience
 1. Back-end support for online post-experience pages
