@@ -40,6 +40,6 @@ Note: must-haves in _italics_
 3. _Remote access from Internet via ssh/vnc_
 4. _Macs configured (and rigorously tested) to boot smoothly
     into the application without docent interaction_
-5. _Macs configured (and rigorously tested) to recover_
+5. _Macs configured (and rigorously tested) to recover
     from unexpected failure (dead or disconnected cable, loss of internet, loss of power, etc.) 
-    without docent/tech interaction
+    without docent/tech interaction_
