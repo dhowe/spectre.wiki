@@ -2,8 +2,8 @@ Note: must-haves in _italics_
 
 ### HARDWARE / VIDEO / ETC
 1. _Proper tracking of touch-screen (Iiyama)_
-2. Camera integration into monolith 
-	to support high-quality profile image capture as well as continuous video capture
+2. _Camera integration into monolith 
+	to support high-quality profile image capture as well as continuous video capture_
 3. _Redo voice on Spectre Intro Video (and fix audio level on other video)_
 4. _Wireless keyboards (with USB dongles), one for _each_ monolith_
 5. _Easy on/off back-plates for monoliths (velcro probably ok)_
