@@ -1,3 +1,4 @@
+Note: must-haves in _italics_
 
 ### HARDWARE / VIDEO / ETC
 1. Proper tracking of touch-screen (Iiyama)
