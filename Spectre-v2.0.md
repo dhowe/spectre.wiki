@@ -1,5 +1,16 @@
 Note: must-haves in _italics_
 
+### TASKs
+1. Front-End Dev work (100 hrs)
+2. Back-End Dev work (D)
+1. Design work (10 hrs)
+1. Camera Hardware Integration (B)
+1. COMPUTERS: Configuration from Master (B)
+1. TESTING: Rigorous Testing of full-set (B)
+1. HOME: space for testing, in-kind support, network support
+2. HARDWARE: keyboards(6), cameras(6), touring cases(6)
+
+
 ### HARDWARE / VIDEO / ETC
 1. _Proper tracking of touch-screen (Iiyama)_
 2. _Camera integration into monolith 
