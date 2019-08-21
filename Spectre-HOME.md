@@ -1,6 +1,6 @@
-Note: must-haves in _italics_
 
-### TASKs
+
+### TASKS
 1. Front-End Dev work (100 hrs)
 2. Back-End Dev work (D)
 1. Design work (10 hrs)
@@ -10,6 +10,7 @@ Note: must-haves in _italics_
 1. HOME: space for testing, in-kind support, network support
 2. HARDWARE: keyboards(6), cameras(6), touring cases(6)
 
+Note: must-haves in _italics_
 
 ### HARDWARE / VIDEO / ETC
 1. _Proper tracking of touch-screen (Iiyama)_
