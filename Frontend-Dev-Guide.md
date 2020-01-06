@@ -2,7 +2,7 @@
 
 ### New Front-enders
 
-The application consists of a server and a client component (the server should not be required for front-end work). The target platform is a 42" touch screen driven by a Raspberry PI 3B+. The target resolution is 1080x1920 (portrait), with 300px headers and footers, and the target browser is Chromium (not Chrome) version 72.
+The application consists of a server and a client component. The target platform is a 42" touch screen driven by a Mac Mini. The target resolutions are 1080x1920 (portrait) with 300px headers and footers, and 1920x1080 (landscape) and the target browser is Chrome.
 
 1. Make sure that you can build the entire project according to the [README.md](https://github.com/dhowe/spectre/)
 2. Verify that you can view/navigate the client app in the browser at http://localhost:3000 (you may want to use Chromium's  device-mode in the developer tools to see it properly).
