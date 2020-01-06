@@ -1,14 +1,15 @@
 
 
 ### TASKS
-1. Front-End Dev work (100 hrs)
+1. Front-End Dev work (D/K)
 1. Back-End Dev work (D)
-1. Design work (10-15 hrs)
-1. Camera Hardware Integration (B)
-1. COMPUTERS: Configuration/cloning from Master (B)
-1. TESTING: Rigorous Testing of 6 monoliths (B)
-1. HARDWARE: keyboards(6), cameras(6), touring cases(6)
-1. HOME: space for testing, in-kind support, network support, press
+1. Design work (10-20 hrs*)
+1. Initial camera integration (D)
+1. Server configuration (D)
+1. Client configuration during February tests (D/B)
+1. TESTING: Rigorous/extensive testing of 6 monoliths, with cameras, current-users (B/T)
+1. HARDWARE: wireless keyboards(6*), screens(6), touring cases(6) (B)
+1. ENV: space for extensive TESTING, with proper network setup, etc. (B)
 
 Note: must-haves in _italics_
 
@@ -16,7 +17,7 @@ Note: must-haves in _italics_
 1. _Proper tracking of touch-screen (Iiyama)_
 2. _Camera integration into monolith 
 	to support high-quality profile image capture as well as continuous video capture_
-3. _Redo voice on Spectre Intro Video (and fix audio level on other video)_
+3. _Redo/fix problematic videos_
 4. _Wireless keyboards (with USB dongles), one for _each_ monolith_
 5. _Easy on/off back-plates for monoliths (velcro probably ok)_
 
