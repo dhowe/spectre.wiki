@@ -8,11 +8,19 @@
 1. Integration of 'active-users' (D/K)
 1. Server configuration (D)
 1. Client configuration during February tests (D/B)
-1. TESTING: Rigorous/extensive testing of 6 monoliths, with cameras, current-users (B/T)
+1. TESTING: rigorous/extensive testing of 6 monoliths, with cameras, current-users (B/T)
 1. HARDWARE: wireless keyboards(6*), screens(6), touring cases(6) (B)
 1. ENV: space for extensive TESTING, with proper network setup, etc. (B)
 
-Note: must-haves in _italics_
+
+*note: must-haves are in _italics_
+
+### ROLES
+1. _Visual Designer_ 
+1. _Producer_
+1. UX Consultant
+1. Usability Tester
+
 
 ### HARDWARE / VIDEO / ETC
 1. _Proper tracking of touch-screen (Iiyama)_
