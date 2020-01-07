@@ -23,23 +23,23 @@ Note: must-haves in _italics_
 5. _Easy on/off back-plates for monoliths (velcro probably ok)_
 
 ### SOFTWARE-FE
-1. Make UI responsive (landscape/portrait)
+1. _Make UI responsive (landscape/portrait)_
 1. _Add 'Terms of Service' at start_
 1. _'Photo Booth' app or surreptitious profile image capture_
 1. _Real previous user selection with 'active user' preference_
-1. Post-experience Pages on Website
+1. _Post-experience Pages on Website_
 1. Post-experience via Emails/Social
 1. Feedback (+/-) on tasks (especially Ad-Generator)
 1. Shallow-Fake sequence integration
 1. _Improved Dark Ad Generator_
 1. _Improved Text-generation_
-1. Multiple first-page images (random)
+1. Multiple first-page images (random, video?)
 1. _Significant design cleanup / improvement_
     (cleaner design / more motion / better UX / subtle video background)
 1. _Significant/rigorous Q/A testing on with monoliths ***_
 
 ### SOFTWARE-BE
-1. Login via email or social media handle
+1. _Login via email_ or social media handle
 1. _Storage/retrieval of profile images_
 1. _All user actions/paths/data stored in DB_
 1. _Detection of (and preference for) ‘active’ users_
@@ -57,4 +57,4 @@ Note: must-haves in _italics_
 5. _Macs configured (and rigorously tested) to recover
     from unexpected failure (dead or disconnected cable, loss of internet, loss of power, etc.) 
     without docent/tech interaction_
-6. One backup mac (per site) in case of unrecoverable crash
+6. _One backup mac mini (per site) in case of unrecoverable crash_
