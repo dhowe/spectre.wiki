@@ -3,8 +3,9 @@
 ### TASKS
 1. Front-End Dev work (D/K)
 1. Back-End Dev work (D)
-1. Design work (10-20 hrs*)
+1. Design work (~20 hrs*)
 1. Initial camera integration (D)
+1. Integration of 'active-users' (D/K)
 1. Server configuration (D)
 1. Client configuration during February tests (D/B)
 1. TESTING: Rigorous/extensive testing of 6 monoliths, with cameras, current-users (B/T)
