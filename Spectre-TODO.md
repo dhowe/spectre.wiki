@@ -13,7 +13,7 @@
 1. ENV: space for extensive TESTING, with proper network setup, etc. (B)
 
 
-**note: must-haves are in _italics_**
+**Note: must-haves are in _italics_**
 
 ### ROLES
 1. _Visual Designer_ 
