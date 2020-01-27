@@ -1,0 +1,5 @@
+1. Install mongodb from [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+1. Create a .env file (for the server) at the top-level to contain db access info
+1. Create a .env file (for the client) within the 'client' directory
+1. ask the admins for the developer login/password info
+1. do $ yarn test to create the default db
